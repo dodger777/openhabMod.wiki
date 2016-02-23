@@ -1,9 +1,12 @@
 New action for jsr223 script:
 
-1. reloadTriggers(MyRuleInstance)
-2. 
+1. Openhab.getJsr223Action()
+2. reloadTriggers(MyRuleInstance)
 
-###1 - reloadTriggers(MyRuleInstance)
+###1 - Openhab.getJsr223Action()
+This is only to get the action class. I try to add it to the regular action class(`getAction()`), but it dit not work.
+
+###2 - reloadTriggers(MyRuleInstance)
 You can make the engine reload your trigger. This can be useful if you need to change trigger on the fly.
 
 *test.groovy*
