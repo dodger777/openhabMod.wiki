@@ -19,7 +19,7 @@ class TestImpl implements Rule {
     def logger = Openhab.getLogger('Test')
     def jsr = Openhab.getJsr223Action()
     def instance = this
-        boolean isStop = false
+    boolean isStop = false
 
     TestImpl() {
         logger.info('Test init')
@@ -28,9 +28,9 @@ class TestImpl implements Rule {
     java.util.List<EventTrigger> getEventTrigger() {
         def myTrigger = []
         myTrigger << new StartupTrigger()
-                if(isStop){
-                    myTrigger << new ShutdownTrigger()
-                }
+        if(isStop){
+            myTrigger << new ShutdownTrigger()
+        }
         return myTrigger
     }
 
